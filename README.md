@@ -13,6 +13,7 @@ menggunakan Git dan GitHub untuk tugas mata kuliah.
 ## Cara Menjalankan
 Prasyarat: Python 3.8 atau lebih baru.
 
+#code
 ```bash
 git clone https://github.com/davidwantania/kalkulator-kolaborasi.git
 cd kalkulator-kolaborasi
